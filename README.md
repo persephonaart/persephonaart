@@ -1,5 +1,5 @@
 ## Hi, I'm Elena <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="60"></h2>
-### QA Engineer (Full-Stack Testing: UI, API, DB, Automation) 
+### QA Engineer - Automation / AI / Web / Mobile / API 
 
 * 🧡 Software test engineer, researcher & study coordinator
 * 🐍 Python-based test automation
