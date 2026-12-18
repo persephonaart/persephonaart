@@ -2,7 +2,7 @@
 ### QA Engineer - Automation / AI / Web / Mobile / API 
 
 * 🧡 Software development engineer in test, researcher & study coordinator
-* 🐍 Python-based test automation
+* 🐍 Python-based development and test automation
 
 [![HH Badge](https://img.shields.io/badge/-HeadHunter-red?style=plastic&logoColor=white&link=https://hh.ru/resume/b18374faff0d4203880039ed1f75494f6a7269?print=true)](https://hh.ru/resume/b18374faff0d4203880039ed1f75494f6a7269?print=true)
 [![Linkedin Badge](https://img.shields.io/badge/-Telegram-blue?style=plastic&logo=telegram&logoColor=white&link=http://t.me/persephonaart)](http://t.me/persephonaart)
